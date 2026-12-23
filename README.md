@@ -32,7 +32,7 @@ Total: **370** lines of code across **8** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.19` (2023-10-10)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **370** lines of code across **8** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 3 · **Commits**: 4597
+- **Releases**: 9 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 3 · **Commits**: 4600
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 56 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 139 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 249 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 542 |
-| 360d | 2025-12-27 | 0 | 0 | 0 | 0 | 0 | 1262 |
-| last720d | 2025-01-01 | 0 | 0 | 0 | 0 | 0 | 2720 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 59 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 142 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 252 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 545 |
+| 360d | 2025-12-28 | 0 | 0 | 0 | 0 | 0 | 1265 |
+| last720d | 2025-01-02 | 0 | 0 | 0 | 0 | 0 | 2719 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for ghfetch lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:05:22Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:31:49Z._
