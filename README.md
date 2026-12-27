@@ -32,7 +32,7 @@ Total: **370** lines of code across **8** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.19` (2023-10-10)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **370** lines of code across **8** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 3 · **Commits**: 4609
+- **Releases**: 9 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 3 · **Commits**: 4612
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 68 |
-| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 151 |
-| 90d | 2026-09-27 | 0 | 0 | 0 | 0 | 0 | 261 |
-| last180d | 2026-06-29 | 0 | 0 | 0 | 0 | 0 | 554 |
-| 360d | 2025-12-31 | 0 | 0 | 0 | 0 | 0 | 1274 |
-| last720d | 2025-01-05 | 0 | 0 | 0 | 0 | 0 | 2716 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 58 |
+| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 130 |
+| 90d | 2026-09-28 | 0 | 0 | 0 | 0 | 0 | 238 |
+| last180d | 2026-06-30 | 0 | 0 | 0 | 0 | 0 | 529 |
+| 360d | 2026-01-01 | 0 | 0 | 0 | 0 | 0 | 1249 |
+| last720d | 2025-01-06 | 0 | 0 | 0 | 0 | 0 | 2715 |
 
 ## Release assets
 
@@ -68,14 +68,6 @@ Total: **370** lines of code across **8** files in the top 5 languages.
 | [ghfetch_Windows_i386.zip](https://github.com/orangekame3/ghfetch/releases/download/v0.0.19/ghfetch_Windows_i386.zip) | 3.9 MiB | `native/win/x64` |
 | [ghfetch_Windows_x86_64.zip](https://github.com/orangekame3/ghfetch/releases/download/v0.0.19/ghfetch_Windows_x86_64.zip) | 4.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/ghfetch). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.0.19` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ghfetch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ghfetch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +77,4 @@ Install metadata for ghfetch lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:31:49Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:23:35Z._
